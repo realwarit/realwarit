@@ -1,0 +1,30 @@
+name: Generate Pastel Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Generate pastel contribution snake (Light & Dark)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#FF758F&color_dots=#FFF0F3,#FFCCD5,#FFB3C1,#FF8FAB,#FB6F92
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#FFB3C1&color_dots=#1F1D2B,#59324B,#8C4A6B,#C76D93,#FF8FAB
+
+      - name: Push snake SVG to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
