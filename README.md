@@ -50,13 +50,11 @@
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=realwarit&show_icons=true&bg_color=fff5f8&border_color=ffc2d1&title_color=e05780&icon_color=ff758f&text_color=5c4b51" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=realwarit&layout=compact&bg_color=fff5f8&border_color=ffc2d1&title_color=e05780&text_color=5c4b51" />
-</div>
+### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=realwarit&background=FFF5F8&border=FFC2D1&stroke=FFC2D1&ring=FF758F&fire=FF758F&currStreakNum=E05780&sideNums=E05780&currStreakLabel=E05780&sideLabels=5C4B51&dates=8D7B82" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=realwarit&show_icons=true&bg_color=fff5f8&border_color=ffc2d1&title_color=e05780&icon_color=ff758f&text_color=5c4b51" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=realwarit&layout=compact&bg_color=fff5f8&border_color=ffc2d1&title_color=e05780&text_color=5c4b51" />
 </div>
 
 ---
