@@ -43,7 +43,11 @@
 
 ### 🎀 Tech Stack & Tools
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,git,github,vscode,figma&perline=7" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,mysql,postgres,docker,git,github,html,css,js,ts,react,nextjs,angular,nodejs,vscode&perline=10" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/YOLO-FF8FAB?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Google_Colab-FFB570?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Node--RED-F28482?style=for-the-badge&logo=nodered&logoColor=white" alt="Node-RED" />
 </div>
 
 ---
